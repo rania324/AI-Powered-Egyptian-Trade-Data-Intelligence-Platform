@@ -1,0 +1,2 @@
+# No Python LLM package is required in this version.
+# Text generation is run by the standalone llama.cpp Windows CPU executable.
